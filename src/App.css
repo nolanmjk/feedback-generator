@@ -1,0 +1,29 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.app-header h2 {
+  color: #fff;
+  margin: 0;
+  margin-right: 32px;
+  white-space: nowrap;
+}
+
+.app-content {
+  padding: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+@media (max-width: 576px) {
+  .app-content {
+    padding: 12px;
+  }
+
+  .app-header h2 {
+    font-size: 15px;
+    margin-right: 12px;
+  }
+}

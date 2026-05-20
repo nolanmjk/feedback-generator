@@ -1,0 +1,90 @@
+{
+  "数学": {
+    "greeting": "{studentName}家长您好！",
+    "sections": [
+      {
+        "title": "一、本节课内容回顾",
+        "body": "本次数学课我们重点讲解了{contentSummary}。课程围绕高考数学核心考点展开，涵盖{knowledgePoints}等内容。课堂上通过典型例题讲解和变式训练，帮助孩子建立完整的知识框架和解题思路。"
+      },
+      {
+        "title": "二、学生学习表现",
+        "body": "在本次课程中，{studentName}同学{performanceSummary}。从课堂练习的完成情况来看，{exerciseFeedback}。"
+      },
+      {
+        "title": "三、优点与提升方向",
+        "body": "孩子的优势在于{strengths}。需要进一步加强的方面包括{weaknesses}。在接下来的课程中，我们会针对薄弱环节进行专项训练。"
+      },
+      {
+        "title": "四、给家长的建议",
+        "body": "建议家长{parentSuggestion}。距离高考日益临近，数学作为拉分关键科目，需要持续的练习和总结。我们会根据孩子的掌握情况动态调整教学节奏，也请您关注孩子的作业完成情况。"
+      }
+    ],
+    "closing": "感谢您的信任与支持！如有任何疑问，欢迎随时与我沟通。\n{teacherName}老师\n{date}"
+  },
+  "物理": {
+    "greeting": "{studentName}家长您好！",
+    "sections": [
+      {
+        "title": "一、本节课内容回顾",
+        "body": "本次物理课我们重点讲解了{contentSummary}。课程围绕高考物理核心考点展开，涵盖{knowledgePoints}等关键内容。通过物理模型的构建和典型题型的分析，帮助孩子理解物理概念的本质和规律。"
+      },
+      {
+        "title": "二、学生学习表现",
+        "body": "在本次课程中，{studentName}同学{performanceSummary}。从课堂练习的完成情况来看，{exerciseFeedback}。"
+      },
+      {
+        "title": "三、优点与提升方向",
+        "body": "孩子的优势在于{strengths}。需要进一步加强的方面包括{weaknesses}。物理学科强调理解与应用相结合，后续我们会加强相关能力的训练。"
+      },
+      {
+        "title": "四、给家长的建议",
+        "body": "建议家长{parentSuggestion}。物理是理科综合中的重要科目，需要重视基础知识理解和方法积累。我们会持续关注孩子的学习状态。"
+      }
+    ],
+    "closing": "感谢您的信任与支持！如有任何疑问，欢迎随时与我沟通。\n{teacherName}老师\n{date}"
+  },
+  "化学": {
+    "greeting": "{studentName}家长您好！",
+    "sections": [
+      {
+        "title": "一、本节课内容回顾",
+        "body": "本次化学课我们重点讲解了{contentSummary}。课程围绕高考化学核心考点展开，涵盖{knowledgePoints}等关键内容。通过化学反应原理的分析和典型题目的练习，帮助孩子建立系统的化学知识体系。"
+      },
+      {
+        "title": "二、学生学习表现",
+        "body": "在本次课程中，{studentName}同学{performanceSummary}。从课堂练习的完成情况来看，{exerciseFeedback}。"
+      },
+      {
+        "title": "三、优点与提升方向",
+        "body": "孩子的优势在于{strengths}。需要进一步加强的方面包括{weaknesses}。化学学科知识点多且杂，我们会帮助孩子梳理知识脉络，建立知识网络。"
+      },
+      {
+        "title": "四、给家长的建议",
+        "body": "建议家长{parentSuggestion}。化学需要记忆与理解并重，课后适当的复习和练习对巩固知识点非常重要。"
+      }
+    ],
+    "closing": "感谢您的信任与支持！如有任何疑问，欢迎随时与我沟通。\n{teacherName}老师\n{date}"
+  },
+  "英语": {
+    "greeting": "{studentName}家长您好！",
+    "sections": [
+      {
+        "title": "一、本节课内容回顾",
+        "body": "本次英语课我们重点讲解了{contentSummary}。课程围绕高考英语核心考点展开，涵盖{knowledgePoints}等关键内容。通过讲解与练习相结合的方式，帮助孩子提升英语综合运用能力。"
+      },
+      {
+        "title": "二、学生学习表现",
+        "body": "在本次课程中，{studentName}同学{performanceSummary}。从课堂练习的完成情况来看，{exerciseFeedback}。"
+      },
+      {
+        "title": "三、优点与提升方向",
+        "body": "孩子的优势在于{strengths}。需要进一步加强的方面包括{weaknesses}。英语学习需要长期积累，我们会持续帮助孩子打好基础、提升应试技巧。"
+      },
+      {
+        "title": "四、给家长的建议",
+        "body": "建议家长{parentSuggestion}。英语作为高考必考科目，词汇积累和阅读训练需要日积月累，可以鼓励孩子利用碎片时间多接触英语。"
+      }
+    ],
+    "closing": "感谢您的信任与支持！如有任何疑问，欢迎随时与我沟通。\n{teacherName}老师\n{date}"
+  }
+}

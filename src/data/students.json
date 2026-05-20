@@ -1,0 +1,14 @@
+[
+  { "id": "s01", "name": "张三", "grade": "G12", "subjects": ["数学", "物理", "化学"] },
+  { "id": "s02", "name": "李四", "grade": "G12", "subjects": ["数学", "英语"] },
+  { "id": "s03", "name": "王五", "grade": "G12", "subjects": ["物理", "化学", "数学"] },
+  { "id": "s04", "name": "赵六", "grade": "G12", "subjects": ["英语", "数学"] },
+  { "id": "s05", "name": "陈七", "grade": "G12", "subjects": ["化学", "物理"] },
+  { "id": "s06", "name": "刘八", "grade": "G12", "subjects": ["数学", "物理", "化学", "英语"] },
+  { "id": "s07", "name": "周九", "grade": "G12", "subjects": ["数学", "英语"] },
+  { "id": "s08", "name": "吴十", "grade": "G12", "subjects": ["物理", "化学"] },
+  { "id": "s09", "name": "郑十一", "grade": "G12", "subjects": ["数学", "物理", "化学", "英语"] },
+  { "id": "s10", "name": "冯十二", "grade": "G12", "subjects": ["英语", "数学"] },
+  { "id": "s11", "name": "孙十三", "grade": "G12", "subjects": ["化学", "物理", "数学"] },
+  { "id": "s12", "name": "马十四", "grade": "G12", "subjects": ["数学", "物理"] }
+]
